@@ -1,0 +1,13 @@
+.env
+.venv/
+.chroma/
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+*.sqlite
+*.db
+*.pkl
+*.pt
+*.ckpt
